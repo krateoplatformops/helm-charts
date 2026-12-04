@@ -4982,6 +4982,20 @@ entries:
   core-provider:
   - apiVersion: v2
     appVersion: 1.0.1
+    created: "2026-12-04T16:55:03.450535525Z"
+    dependencies:
+    - name: core-provider-crd
+      repository: file://../crd-chart
+      version: 1.0.1
+    description: Krateo PlatformOps Core Provider
+    digest: 4c994614e05ea1b62ba2ca20b15ab2062a654e6e8de38369e6499b96f8f93914
+    name: core-provider
+    type: application
+    urls:
+    - https://charts.krateo.io/core-provider-1.0.1.tgz
+    version: 1.0.1
+  - apiVersion: v2
+    appVersion: 1.0.1
     created: "2026-10-16T14:35:11.534925611Z"
     dependencies:
     - name: core-provider-crd
@@ -5767,6 +5781,19 @@ entries:
     - https://krateoplatformops.github.io/helm-charts/core-provider-0.21.0.tgz
     version: 0.21.0
   core-provider-crd:
+  - apiVersion: v2
+    created: "2026-12-04T16:55:03.450768903Z"
+    description: Krateo PlatformOps Core Provider CRDs
+    digest: cbb5bdd71ec9edaaab625037c29758e13a8c1bd5a4678a07ea38e8e1b86f5bd8
+    home: https://krateo.io
+    icon: https://github.com/krateoplatformops/krateo/blob/main/docs/media/logo.svg
+    name: core-provider-crd
+    sources:
+    - https://github.com/krateoplatformops/core-provider-chart
+    type: application
+    urls:
+    - https://charts.krateo.io/core-provider-crd-1.0.1.tgz
+    version: 1.0.1
   - apiVersion: v2
     created: "2026-10-16T14:35:11.53971201Z"
     description: Krateo PlatformOps Core Provider CRDs
@@ -17949,4 +17976,4 @@ entries:
     urls:
     - https://krateoplatformops.github.io/helm-charts/vm-azure-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-02T09:59:40.573467819Z"
+generated: "2026-12-04T16:55:03.448509259Z"
