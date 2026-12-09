@@ -10748,6 +10748,20 @@ entries:
     version: 0.1.0
   frontend:
   - apiVersion: v2
+    appVersion: 1.0.31
+    created: "2026-12-09T14:59:10.626186275Z"
+    dependencies:
+    - name: frontend-crd
+      repository: file://../crd-chart
+      version: 1.0.31
+    description: Krateo Frontend
+    digest: 02ea870594faac9c8174765dbc7676090a1df815c35ebb7100ad8bd450b2d895
+    name: frontend
+    type: application
+    urls:
+    - https://charts.krateo.io/frontend-1.0.31.tgz
+    version: 1.0.31
+  - apiVersion: v2
     appVersion: 1.0.30
     created: "2026-10-16T14:35:11.731585354Z"
     dependencies:
@@ -11512,6 +11526,19 @@ entries:
     - https://krateoplatformops.github.io/helm-charts/frontend-0.0.1.tgz
     version: 0.0.1
   frontend-crd:
+  - apiVersion: v2
+    created: "2026-12-09T14:59:10.626991609Z"
+    description: Krateo PlatformOps Frontend CRDs
+    digest: d16c4fcdc37c84bf877f1d8c5ed6f5d2051e7cfecd8af809b5ab1eafccf53539
+    home: https://krateo.io
+    icon: https://github.com/krateoplatformops/krateo/blob/main/docs/media/logo.svg
+    name: frontend-crd
+    sources:
+    - https://github.com/krateoplatformops/frontend-chart
+    type: application
+    urls:
+    - https://charts.krateo.io/frontend-crd-1.0.31.tgz
+    version: 1.0.31
   - apiVersion: v2
     created: "2026-10-16T14:35:11.754524579Z"
     description: Krateo PlatformOps Frontend CRDs
@@ -17976,4 +18003,4 @@ entries:
     urls:
     - https://krateoplatformops.github.io/helm-charts/vm-azure-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-04T16:55:03.448509259Z"
+generated: "2026-12-09T14:59:10.624985498Z"
