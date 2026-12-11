@@ -3324,6 +3324,16 @@ entries:
     version: 0.1.0
   azuredevops-provider:
   - apiVersion: v2
+    appVersion: 0.24.1
+    created: "2026-12-11T15:39:21.212624287Z"
+    description: Krateo PlatformOps Azure DevOps Provider
+    digest: 520f5c9d8b8b533e38f82f1d3d8926501b31b74109e14362a0727aed8f500bb7
+    name: azuredevops-provider
+    type: application
+    urls:
+    - https://charts.krateo.io/azuredevops-provider-0.24.1.tgz
+    version: 0.24.1
+  - apiVersion: v2
     appVersion: 0.24.0
     created: "2026-12-02T09:59:40.574429287Z"
     description: Krateo PlatformOps Azure DevOps Provider
@@ -18003,4 +18013,4 @@ entries:
     urls:
     - https://krateoplatformops.github.io/helm-charts/vm-azure-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-09T14:59:10.624985498Z"
+generated: "2026-12-11T15:39:21.210995363Z"
